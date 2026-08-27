@@ -1,0 +1,1229 @@
+body{
+    margin: 0;
+    font-family:Days One;
+    
+}
+
+.sec1{
+     
+    background-image:url(../images/hero-bg.jpg);
+      position: relative;
+    background-position: center;
+    background-size:cover ;
+ 
+}
+h1{
+    color: #f1f1f1;
+}
+.sec1 .hero{
+    font-size: 32px;
+    font-weight: 700;
+     background-color: rgba(0, 0, 0, 0.788);  
+     width: 100%;
+     height: 100%;
+     
+
+}
+.sec1 .hero span{
+    color:#CBFE1C ;
+}
+.sec1 .hero p{
+    font-family: Chakra Petch;
+    font-size: 14px;
+    font-weight: 400;
+    color:#9A9CA0;
+}
+.buts1{
+    width: 95%;
+    margin: auto;
+    font-size: 12px;
+font-weight:700 ;
+}
+.buts1 .but1{
+    background-color: #CBFE1C;
+    height: 60px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    
+}
+.sec1 .but1 .ll{
+position: absolute;
+top: 0px;
+left: 0px;
+width: 100%;
+height: 100%;
+background-color: #b5b6b847;
+transform: translate(-200px);
+transition: all 0.3s;
+}
+.sec1 .but1:hover .ll{
+transform: translate(0px);
+}
+
+.buts1 .but2{
+    background:none;
+    height: 60px;
+    border-color:  #CBFE1C;
+    color: #CBFE1C;
+    width: 100%;
+
+}
+.sec2{
+background-color: #0B0E13;
+padding-bottom:100px ;
+
+}
+.sec1 img{
+    width: 100%;
+}
+.sec1 .img{
+  
+    width: 90%;
+    height: 300px;
+   background-image: url(../images/hero-img.png);
+   background-position: center;
+   background-size: cover;
+   border: solid 2px #CBFE1C;
+   border-radius: 10px;
+   padding: 2px;
+
+
+   
+}
+
+
+.sec1 .before{
+    background-color: #0B0E13;
+    width: 150px;
+    position: relative;
+    top: 250px;
+    right: 20px;
+    border: solid 1px gray;
+
+}
+.sec1 .before p{
+    color:#848C98;
+    font-size: 10px;
+    font-weight: 100;
+}
+.sec1 .before h3{
+    color: #f1f1f1;
+    font-size: 16px;
+    font-weight: 700;
+}
+ .sec1 i{
+    font-size: 14px;
+    padding-left: 5px;
+ }
+.sec1 .but2:hover{
+    background-color: #C3F41C;
+    color: #0B0E13;
+}
+
+
+.test22{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.test22 .lin1{
+    margin-top: -10px;
+    margin-right: 10px;
+    width: 60px;
+    height: 4px;
+    background-image: linear-gradient(to left, #C3F41C,black);
+}
+.test22 .lin2{
+    margin-top: -10px;
+    margin-left: 10px;
+    width: 60px;
+    height: 4px;
+    background-image: linear-gradient(to right, #C3F41C,black);
+}
+/* =========sec2============== */
+.sec2 .title h5{
+    color: #cbfe1c;
+    font-family: Chakra Petch;
+    font-weight: 700;
+    font-size: 13px;
+    position: relative;
+} 
+
+
+
+.sec2 .title h2{
+    color:white;
+    font-family: Days One, sans-serif;
+    font-weight: 700;
+    font-size: 34px;
+} 
+img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+
+/* =========slid1================= */
+
+.iner1{
+position: relative;
+border-radius: 20px;
+background-color: #1CE072;
+overflow: hidden;
+
+}
+
+.lair1{
+width: 100%;
+height: 100%;
+opacity: 0;
+position: absolute;
+top: 0px;
+left: 0px;
+background-image: linear-gradient( rgba(244, 241, 241, 0), #c9fe1c8e );
+border-radius: 20px;
+}
+
+.left{
+    background-color: #29461B;
+    color: #f1f1f1;
+    padding: 5px 10px;
+    
+}
+.left h5{
+      font-family:Chakra Petch , sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 0px;
+}
+
+.right{
+    background-color: #29461B;
+    color: #f1f1f1;
+    padding: 5px 10px;
+}
+.right h5{
+      font-family:Chakra Petch , sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 0px;
+}
+.top{
+    
+transition: all 0.8s;
+position: absolute;
+top: -30px;
+}
+
+.footer{
+    position: absolute;
+     color: #0B0E13;
+     margin-left: 10px;
+    transition: all 1s;
+}
+ .iner1:hover .lair1{
+    opacity: 1;
+    border: solid 3px #c9fe1cba;     
+ }
+.iner1 img{
+    transition: all 0.5s;
+}
+.iner1:hover img{
+    transform: scale(1.2);
+}
+
+.iner1:hover .top{
+    transform: translateY(40px);
+ }
+.iner1:hover .footer{
+    transform: translateY(-60px);
+}
+.slid1,.slid2,.slid3{
+    display: none !important;
+}
+.sec2 .active{
+    display: flex !important;
+}
+
+
+.slid1,.slid2 ,.slid3{ width: 90%;
+  
+    margin: auto;
+}
+.test2{
+   
+ 
+    height: 100px;
+    margin-top: 10px;
+    width: 400px;
+    margin: auto;
+   
+    position: relative;
+}
+#lef{
+position: absolute;
+ top: 45px;
+
+    
+}
+#wr{
+    position: absolute;
+   left: 90px;
+    top: 45px;
+  
+
+}
+.btn3{
+    border:solid 2px #CBFE1C;
+    color: #CBFE1C;
+    font-family:Chakra Petch,sans-serif ;
+    font-size: 18px;
+    font-weight: 700;
+    background: none;
+    padding: 15px 20px;
+    position: relative;
+    bottom: 50px;
+    left: 200px;
+     top: 45px;
+}
+.btn3:hover{
+    background-color: #CBFE1C;
+    color: black;
+}
+/* ==========sec3================= */
+.sec3 .header1{
+    font-weight: 700;
+    font-size: 16px;
+    font-family: "Chakra Petch", sans-serif;
+    color: #CBFE1C;
+    text-align: center;
+    margin-top: 40px;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sec3 .header2{
+    text-align: center;
+}
+.sec3 .header2 h2{
+    font-family: "Days One", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #f1f1f1;
+}
+
+.sec3 .header2 h3{
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #f1f1f1;
+}
+.sec3 .header2 h3 span{
+    color: #CBFE1C;
+}
+.header1 .line1{
+   
+    background-image: linear-gradient(to right,black,#CBFE1C);
+    width: 100px;
+    height: 5px;
+    margin-right: 10px;
+}
+.header1 .line2{
+    background-image: linear-gradient(to left,black,#CBFE1C);
+    width: 100px;
+    height: 5px;
+    margin-left: 10px;
+
+}
+.sec3 .card1{
+    background-color: #1A1A1A;
+    color: #f1f1f1;
+    height: 300px;
+    text-align: center;
+    border-radius: 10px;
+   
+}
+.sec3 .icon{
+  
+    border-radius: 5px;
+    
+}
+.row{
+    box-sizing: border-box;
+ 
+}
+.c1{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    border: solid 2px black;
+    position: relative;
+}
+.c2{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    border: solid 2px black;
+    position: relative;
+}
+.icon i{
+    font-size: 30px;
+     
+}
+.card1 .c1 .icon{
+    background-color: #00000049;
+    width: 60px;
+    padding: 15px 0px;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.card1 .c1:hover{
+    border-color: #C2FC2C;
+    cursor: pointer;
+}
+
+#arrow1{
+    font-size: 40px;
+    position: absolute;
+   left:-50px;
+   top:-60px;
+  
+ 
+}     
+
+ .card1:hover .icon{
+    background-color: #CBFE1C;
+  
+ }
+.card1:hover i{
+    color: #0B0E13 !important;
+     
+}
+
+.c1:hover #arrow1{
+  transform: translateY(80px);
+  rotate: -40deg; 
+  transition: transform 0.3s; 
+  color: #C2FC2C !important; 
+}
+#arrow2{
+    font-size: 40px;
+    position: relative;
+   left:120px;
+   top:80px;
+   transition:transform 0.3s;
+    color: #C2FC2C !important;
+}
+.c1:hover #arrow2{
+    transform: translateY(50px);
+    rotate: 140deg; 
+}
+
+.imm{
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/what-we-do-1.png) !important;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    
+}
+.imm2{
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/what-we-do-2.png) !important;
+    background-position: center;
+    background-size: cover;
+     border-radius: 10px;
+}
+/* ============================================= */
+/* ==================sec4============================= */
+.sec4{
+    background-image: radial-gradient(#CBFE1C,black);
+    padding-top: 30px;
+    margin-top: 40px;
+}
+.sec4 .line3{
+    height: 4px;
+    background-image: radial-gradient( #CBFE1C,black);
+     box-shadow:2px 2px 10px #CBFE1C;
+}
+.sec4 .cont .imgs{
+    width: 90%;  
+    translate:-1000px ;
+    margin-top: 50px;
+}
+.sec4 .cont .imgs .img1{
+   
+    margin-left: 10px;
+    animation: move 4s infinite;
+}
+.cont{
+    margin: auto;
+    width: 80%;
+    overflow: hidden;
+}
+@keyframes move {
+0%{translate:0%; }
+5%{translate: 10%;}
+10%{translate: 20%;}
+15%{translate: 30%;}
+20%{translate: 40%;}
+25%{translate: 50%;}
+30%{translate: 60%;}
+35%{translate: 70%;}
+40%{translate: 80%;}
+45%{translate: 90%;}
+50%{translate: 100%;}
+55%{translate: 110%;}
+60%{translate: 120%;}
+65%{translate: 130%;}
+70%{translate: 140%;}
+75%{translate: 150%;}
+80%{translate: 160%;}
+85%{translate: 170%;}
+90%{translate: 180%;}
+95%{translate: 190%;}
+100%{translate: 200%;}
+}
+/* =============== */
+.cont2{
+    margin: auto;
+    width: 80%;
+    overflow: hidden;
+}
+.sec4 .cont2 .imgs .img1{
+   
+    margin-left: 10px;
+    animation: move2 4s infinite;
+}
+.sec4 .cont2 .imgs{
+    width: 90%;  
+    padding-bottom: 30px;
+    
+    
+}
+
+
+@keyframes move2 {
+0%{translate: -0%; }
+5%{translate: -10%;}
+10%{translate: -20%;}
+15%{translate: -30%;}
+20%{translate: -40%;}
+25%{translate: -50%;}
+30%{translate: -60%;}
+35%{translate: -70%;}
+40%{translate: -80%;}
+45%{translate: -90%;}
+50%{translate: -100%;}
+55%{translate: -110%;}
+60%{translate: -120%;}
+65%{translate: -130%;}
+70%{translate: -140%;}
+75%{translate: -150%;}
+80%{translate: -160%;}
+85%{translate: -170%;}
+90%{translate: -180%;}
+95%{translate: -190%;}
+100%{translate: -200%;}
+}
+/* ==============sec5================= */
+
+
+.sec5{
+text-align: center;
+padding-top: 50px;
+}
+
+.sec5 .header1{
+ 
+    font-weight: 700;
+    font-size: 15px;
+    font-family: "Chakra Petch", sans-serif;
+    color: #C3F41C;
+    text-align: center;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sec5 h2{
+    font-family: Days One;
+    font-size: 45px;
+    font-weight: 700;
+    color: #f1f1f1;
+}
+.sec5 p{
+    font-family:"Chakra Petch", sans-serif ;
+    font-size: 15px;
+    font-weight: 400;
+    color:#98A0AE ;
+}
+.sec5 .imgs{
+    width: 90%;
+    margin: auto;
+}
+.sec5 .imgs .card1{
+    height: 400px;
+    background-image: url(../images/avatar-1.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+     margin-top: 30px;
+}
+.sec5 .footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    top: 300px;
+}
+.sec5 .footer h3{
+rotate: 90deg;
+position: relative;
+bottom: 30px;
+color: #CBFE1C;
+font-family: "Chakra Petch", sans-serif;
+font-size: 16px;
+font-weight: 700;
+}
+.sec5 .footer h6{
+    color: #CBFE1C;
+    font-family:"Chakra Petch", sans-serif; 
+    font-size: 12px;
+    font-weight: 400;
+}
+.footer h4{
+    font-family:"Days One", sans-serif; 
+    font-size: 18px;
+    font-weight: 700;
+}
+.footer p{
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+
+/* =============================== */
+.sec5 .imgs .card2{
+    height: 400px;
+    background-image: url(../images/avatar-2.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+    margin-top: 30px;
+    
+}
+.sec5 .imgs .card3{
+    height: 400px;
+    background-image: url(../images/avatar-3.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+     margin-top: 30px;
+}
+.sec5 .imgs .card4{
+    height: 400px;
+    background-image: url(../images/avatar-4.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+     margin-top: 30px;
+}
+.sec5 .imgs .card5{
+    height: 400px;
+    background-image: url(../images/avatar-5.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+     margin-top: 30px;
+}
+.sec5 .imgs .card6{
+    height: 400px;
+    background-image: url(../images/avatar-6.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+     margin-top: 30px;
+}
+.sec5 .imgs .card7{
+    height: 400px;
+    background-image: url(../images/avatar-7.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+     margin-top: 30px;
+}
+.sec5 .imgs .card8{
+    height: 400px;
+    background-image: url(../images/avatar-8.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+     margin-top: 30px;
+}
+/* ================================== */
+.sec5 .imgs .card1:hover{
+cursor: pointer;
+}
+.sec5 .imgs .card2:hover{
+cursor: pointer;
+}
+.sec5 .imgs .card3:hover{
+cursor: pointer;
+}
+.sec5 .imgs .card4:hover{
+cursor: pointer;
+}
+.sec5 .imgs .card5:hover{
+cursor: pointer;
+}
+.sec5 .imgs .card6:hover{
+cursor: pointer;
+}
+.sec5 .imgs .card7:hover{
+cursor: pointer;
+}
+.sec5 .imgs .card8:hover{
+cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.sec5 .imgs .layer{
+    width: 100%;
+    height: 100%;
+    background-color: #1a1a1a92;
+    transition: all 1s;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.sec5 .layer:hover{
+    transform: translateY(-400px);
+}
+
+
+
+
+
+
+/* ===================================== */
+/* =============sec6=================== */
+.sec6{
+    background-color:#0E1420 ;
+padding-top: 40px;
+padding-bottom: 50px;
+}
+.sec6 .header h2{
+    color: white;
+    font-family: "Days One", sans-serif;
+     font-size: 42px;
+     font-weight: 700;
+     text-align: center;
+
+}
+.sec6 .header p{
+font-family: "Chakra Petch", sans-serif;
+font-size: 14px;
+font-weight: 400;
+color: #7A828F;
+text-align: center;
+
+}
+
+.sec6 .header .head h4{
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #C3F41C;
+    margin-bottom: 0px;
+
+}
+.sec6 .header .head{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sec6 .header .head .line1{
+    background-image: linear-gradient(to right, black, #C3F41C);
+    width: 50px;
+    height: 4px;
+    margin-right: 10px;
+}
+.sec6 .header .head .line2{
+    background-image: linear-gradient(to left, black, #C3F41C);
+    width: 50px;
+    height: 4px;
+    margin-left: 10px;
+}
+/* ==============parts=============================] */
+.parts{
+
+    width: 100%;
+  
+}
+
+.parts .part1 .card1{
+    background-color:#1E2939 ;
+    width: 90%;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    margin: auto;
+    border-radius: 20px;
+     margin-bottom: 30px;
+}
+.parts .part1 .icon1 i{
+    font-size: 30px;
+    position: relative;
+    right: 17px;
+  
+}
+.parts .part1 .icon1{
+    background-color: #C3F41C;
+    width: 40px;
+    border-radius: 25px;
+    padding: 15px 30px;
+    margin-right: 10px;
+    
+}
+.parts .part1 .right1 h2{
+    font-family: "Days One", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+}
+.parts .part1 .right1 p{
+    font-family:"Chakra Petch", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #9098A7;
+    margin-bottom: 0px;
+}
+ 
+.parts .part1 .footerr {
+    background-image: linear-gradient(to right ,#C2FC2C,#1CE072);
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    margin: auto;
+}
+.parts .part1 .footerr h2{
+font-family: "Days One", sans-serif;
+font-size: 21px;
+font-weight: 700;
+
+}
+.parts .part1 .footerr p{
+font-family: "Chakra Petch", sans-serif;
+font-size: 14px;
+font-weight: 400;
+color: #0b0e13;
+}
+.parts .part1 .icons div{
+    background-color: black;
+    width: 40px;
+    border-radius: 25px;
+    padding: 15px 30px;
+    margin-right: 10px;
+    
+}
+.parts .part1 .icons{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:200px;
+    
+}
+.parts .part1 .icons div i{
+font-size: 20px;
+position: relative;
+right: 14px;
+
+}
+.parts .part1 .icons div:hover{
+background-color: #080b09a2;
+cursor: pointer;
+}
+.parts .part1{
+height: 750px;
+}
+
+
+/* ====================part2============================ */
+.sec6 .part2{
+    background-color: #1E2939;
+width: 90%;
+margin-top: 30px;
+margin: auto;
+    padding: 15px;
+    border-radius: 20px;
+
+   margin-top: 70px;
+}
+.part2 h2{
+    color: white;
+    font-family: "Days One", sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+
+}
+.sec6 .part2 input{
+    background-color: #364153;
+    border-radius: 5px;
+   border: none;
+    height: 40px;
+    margin-bottom: 30px;
+     font-family: "Chakra Petch", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    padding-left: 10px;
+}
+input:focus{
+     outline: none;
+     border: solid 2px #C2FC2C !important;
+    
+}
+textarea:focus{
+     outline: none;
+     border: solid 2px #C2FC2C !important;
+    
+}
+.sec6 .part2 label{
+    font-family:"Chakra Petch", sans-serif; ;
+    font-size: 16px;
+    font-weight: 400;
+     color: #D1D5DC;
+}
+.sec6 .part2 .head input{
+    width: 100%;
+    
+}
+.sec6 .part2 select{
+    background-color: #364153;
+    border-radius: 5px;
+    border: solid 2px #364153;
+    height: 40px;
+    margin-bottom: 30px;
+     font-family: "Chakra Petch", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    padding-left: 10px;
+    width: 100%;
+    color:#f1f1f1 ;
+}
+.sec6 .part2 textarea{
+    background-color: #364153;
+    border-radius: 5px;
+    border: solid 2px #364153;
+    height: 40px;
+    margin-bottom: 30px;
+     font-family: "Chakra Petch", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    padding-left: 10px;
+    padding-top: 10px;
+    width: 100%;
+    height: 130px;
+    color:#f1f1f1 ;
+
+}
+.chick{
+  
+display: flex;
+align-items: center;
+font-size: 14px;
+font-weight: 400;
+font-family:"Chakra Petch", sans-serif;
+margin-bottom: 3px;
+   
+}
+.chick input{
+   margin-top: 30px;
+   margin-right: 10px;
+   width: 20px;
+}
+
+.button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color:#CBFE1C ;
+    border-radius: 10px;
+    height: 50px;
+    position: relative;
+    overflow: hidden;
+
+}
+.lier11{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    background-color: #cbced33c;
+    transform: translate(-500px);
+    transition: all 0.5s;
+}
+.button:hover .lier11{
+    cursor: pointer;
+    transform: translate(0px);
+
+
+}
+.button h4{
+    font-size: 16px;
+    font-weight: 700;
+    font-family:"Chakra Petch", sans-serif; 
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.foot h2{
+    font-family:"Chakra Petch", sans-serif; 
+    font-size: 21px;
+    font-weight: 700;
+    color:#C3F41C ;
+}
+.foot p{
+    font-family:"Chakra Petch", sans-serif; 
+    font-size: 14px;
+    font-weight: 400;
+    color: #f1f1f1;
+}
+.foot{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 30px;
+}
+ .hr{
+    width: 100%;
+    height: 1px;
+    background-color: #7A828F;
+    margin-top: 30px;
+}
+/* ========================================== */
+/* =======================finall====================== */
+.finall{
+    background-color: #0B0E13;
+    padding:30px;
+   
+    
+}
+.finall h3{
+    font-family:"Chakra Petch", sans-serif; 
+    font-size: 18px;
+    font-weight: 700;
+    color: #C3F41C;
+    margin-left: 10px;
+}
+.finall h6:hover{
+color: #C3F41C !important;
+cursor: pointer;
+}
+.finall p{
+    color:"Chakra Petch", sans-serif; 
+    font-size: 14px;
+    font-weight: 400;
+    color: #f1f1f1;
+}
+.finall .logs{
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.finall h4{
+    font-family: "Days One", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+ 
+}
+.finall h6{
+    font-family:"Chakra Petch", sans-serif; 
+    font-size: 14px;
+    font-weight:400 ;
+    color:#f1f1f18a;
+}
+.finall i:hover{
+   color: #C2FC2C !important;
+   cursor: pointer;
+   
+}
+
+
+.ddd h3{
+    font-family:"Chakra Petch", sans-serif; ;
+    font-size: 15px;
+    font-weight:400 ;
+    color: white;
+    margin-left: 10px;
+    padding-top: 10px;
+    display: none;
+}
+
+
+
+
+
+/* =============navbar================== */
+#sec1, #sec2, #sec3, #sec4, #sec5{
+    scroll-margin-top: 40px;
+   
+}
+
+.navbar .logo h3{
+    font-family:Chakra Petch ;
+    font-size: 18px;
+    font-weight: 700;
+    color: #cbfe1c;
+}
+.navbar ul li a{
+font-family:Chakra Petch, sans-serif;
+font-weight: 400;
+font-size: 16px;
+}
+.active{
+  color: #CBFE1C !important;
+  
+   
+}
+.tog i:hover{
+    
+    color:#C3F41C !important;
+}
+#btn6{
+    width: 100px;
+    height: 40px;
+    background-color: #C2FC2C;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    font-family: "Chakra Petch", sans-serif;
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+.ll2{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.26);
+    transform: translate(-110px);
+}
+#btn6:hover .ll2{
+    transform: translate(0px);
+}
+.mr{
+  
+   margin-right: 100px;
+}
+.fa-bell:hover,.fa-message:hover ,.ddd h3:hover{
+    color: #C3F41C !important;
+    cursor: pointer;
+
+}
+
+.hrr{
+    background-color: #7a828f6f;
+    width: 90%;
+    height: 2px;
+    display: none;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+ /* ====================media============================= */
+@media(min-width:600px){
+    .sec1 .buts1 .but1, .sec1 .buts1 .but2{
+          width: 200px;
+    }
+ 
+}
+   @media(min-width:990px) {
+        .sec1 .hero{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 10px;
+            gap: 45px;
+        }
+       
+.ddd{
+   
+   
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+   
+}
+
+        .parts .part2{
+            width: 40%;
+        }
+        .sec1 h1{ 
+            font-size: 60px;
+            font-weight: 700;     
+        }
+        .all{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+        .ff{
+            width: 50% !important;
+            
+            
+        }
+    }
+
+@media(max-width:990px) {
+    #btn6{
+        width: 100%;
+        
+       
+    }
+    .ddd h3{
+        display: block;
+    }
+    .hrr{
+        display: block;
+    }
+  
+}
