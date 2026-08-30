@@ -453,7 +453,7 @@ position: absolute;
 }
 .sec4 .cont .imgs{
     width: 90%;  
-    translate:-1000px ;
+    translate:-500px ;
     margin-top: 50px;
 }
 .sec4 .cont .imgs .img1{
@@ -465,6 +465,7 @@ position: absolute;
     margin: auto;
     width: 80%;
     overflow: hidden;
+    
 }
 @keyframes move {
 0%{translate:0%; }
@@ -575,6 +576,8 @@ padding-top: 50px;
     background-size: cover;
     overflow: hidden;
      margin-top: 30px;
+     filter: grayscale(100%);
+     transition: all 1s;
 }
 .sec5 .footer{
     display: flex;
@@ -618,6 +621,8 @@ font-weight: 700;
     background-size: cover;
     overflow: hidden;
     margin-top: 30px;
+     filter: grayscale(100%);
+     transition: all 1s;
     
 }
 .sec5 .imgs .card3{
@@ -627,6 +632,8 @@ font-weight: 700;
     background-size: cover;
     overflow: hidden;
      margin-top: 30px;
+      filter: grayscale(100%);
+     transition: all 1s;
 }
 .sec5 .imgs .card4{
     height: 400px;
@@ -635,6 +642,8 @@ font-weight: 700;
     background-size: cover;
     overflow: hidden;
      margin-top: 30px;
+      filter: grayscale(100%);
+     transition: all 1s;
 }
 .sec5 .imgs .card5{
     height: 400px;
@@ -643,6 +652,8 @@ font-weight: 700;
     background-size: cover;
     overflow: hidden;
      margin-top: 30px;
+      filter: grayscale(100%);
+     transition: all 1s;
 }
 .sec5 .imgs .card6{
     height: 400px;
@@ -651,6 +662,8 @@ font-weight: 700;
     background-size: cover;
     overflow: hidden;
      margin-top: 30px;
+      filter: grayscale(100%);
+     transition: all 1s;
 }
 .sec5 .imgs .card7{
     height: 400px;
@@ -659,6 +672,8 @@ font-weight: 700;
     background-size: cover;
     overflow: hidden;
      margin-top: 30px;
+      filter: grayscale(100%);
+     transition: all 1s;
 }
 .sec5 .imgs .card8{
     height: 400px;
@@ -667,31 +682,41 @@ font-weight: 700;
     background-size: cover;
     overflow: hidden;
      margin-top: 30px;
+      filter: grayscale(100%);
+     transition: all 1s;
 }
 /* ================================== */
 .sec5 .imgs .card1:hover{
 cursor: pointer;
+filter: grayscale(0%);
 }
 .sec5 .imgs .card2:hover{
 cursor: pointer;
+filter: grayscale(0%);
 }
 .sec5 .imgs .card3:hover{
 cursor: pointer;
+filter: grayscale(0%);
 }
 .sec5 .imgs .card4:hover{
 cursor: pointer;
+filter: grayscale(0%);
 }
 .sec5 .imgs .card5:hover{
 cursor: pointer;
+filter: grayscale(0%);
 }
 .sec5 .imgs .card6:hover{
 cursor: pointer;
+filter: grayscale(0%);
 }
 .sec5 .imgs .card7:hover{
 cursor: pointer;
+filter: grayscale(0%);
 }
 .sec5 .imgs .card8:hover{
 cursor: pointer;
+filter: grayscale(0%);
 }
 
 
